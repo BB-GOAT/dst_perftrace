@@ -1,0 +1,10 @@
+{
+  "id": "bbgoat.dst_client_perftrace",
+  "lua": {
+    "entry": "plugin_main.lua",
+    "requires": [
+      "vm.luajit",
+      "DS_LUAJIT_replace_profiler_api"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "dll_abi": 2,
+  "target_mod": "3444078585",
+  "target_version": "3.5.4",
+  "luajit_version": "LuaJIT 2.1.1795575039",
+  "target_runtime_sha256": {
+    "deps\\lua51DS.dll": "a73cb680e087dff493a4755a8dd07511db8a7c4a7358cc1c872bc69255e19b74",
+    "deps\\lua51DS_gengc.dll": "c0cf78d79f4faaf81dbe92ae89c0c903dd64dd3ac5bd52187d50fabe3c805238"
+  },
+  "tracy_version": "0.11.1",
+  "tracy_source_zip_sha256": "2213f8c39ccbda555ec646a6bfa77daabce5837733770937578c06ad20e747cd",
+  "dll_sha256": "27ab78b1c41bd7c11d5f757960a2f85d45b1435def595e5d0e7572c4eb6062df",
+  "engine_signature_rvas": {
+    "push": "0x3cb200",
+    "pop": "0x3cb410"
+  },
+  "engine_signature_provenance": "Current installed Windows x64 executable: unique executable-section matches and 12-byte prologue checks",
+  "tracy_udp_discovery_port": 8086,
+  "tracy_discovery_name": "DST Client PerfTrace",
+  "lua_stack_metadata": "lua_getstack + lua_getinfo(nSl), raw source, definition and sampled lines",
+  "dll_loader": "LoadModDLL; mod-root .dll.pkg and .dll",
+  "system_wait_hooks": false,
+  "tracy_tcp_port_policy": "Bind the first free TCP port from 8087 through 65535; ignore TRACY_PORT"
+}
